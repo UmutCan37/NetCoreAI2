@@ -1,0 +1,21 @@
+﻿# Secrets
+.env
+.env.*
+**/appsettings.*.json
+
+# Visual Studio / VS Code
+.vs/
+.vscode/
+
+# .NET build outputs
+bin/
+obj/
+
+# User-specific
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Logs
+*.log
